@@ -25,10 +25,34 @@ export const profile = {
 // these values are the fallback if the API is slow or rate-limited.
 export const repos = [
   {
+    name: "letter-swarm",
+    desc: "Rebuild figures out of a brand's own letters: they fly on curved paths, morph on scroll and move away from the cursor.",
+    lang: "JavaScript",
+    stars: 0,
+    tags: ["claude-code", "canvas", "scroll"],
+    project: "stris-lethal-art",
+  },
+  {
+    name: "editorial-motion-kit",
+    desc: "Ten drop-in motion components for editorial homepages, like a zoom-collage gallery, a logo-to-rail flight and an ink-reveal menu.",
+    lang: "HTML",
+    stars: 0,
+    tags: ["claude-code", "motion", "html-css-js"],
+    project: "stris-lethal-art-illustration",
+  },
+  {
+    name: "illustration-to-vector",
+    desc: "Turn illustrations stuck in a deck or PDF into clean, layered SVGs, even when they're tiny and cut into pieces.",
+    lang: "JavaScript",
+    stars: 0,
+    tags: ["claude-code", "illustrator", "svg"],
+    project: "stris-lethal-art-illustration",
+  },
+  {
     name: "reference-to-motion",
     desc: "Turn a reference video into a brand motion video: measured frame by frame, cut to the beat, built in Remotion.",
     lang: "JavaScript",
-    stars: 2,
+    stars: 3,
     tags: ["claude-code", "remotion", "music-sync"],
     project: "reference-to-motion",
   },

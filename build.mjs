@@ -208,7 +208,7 @@ page({
       <h2 class="d-xl" id="lab-h" data-split>I build the tools too.</h2>
       <a class="btn on-ink" href="${b}lab.html">Open the Lab <span class="arr">${ARR}</span></a>
     </div>
-    <div class="repos">${repos.slice(0, 3).map((r, i) => repoCard(r, i)).join("")}</div>
+    <div class="repos">${repos.slice(0, 4).map((r, i) => repoCard(r, i)).join("")}</div>
   </div>
 </section>`,
 });
