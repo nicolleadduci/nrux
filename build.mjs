@@ -249,7 +249,7 @@ page({
 /* ── CASE STUDIES ──────────────────────────────────────────── */
 function filmBlock(f, b) {
   if (f.embed) return `<div class="film rv"><button class="film-play" aria-label="Play ${esc(f.title)}"><span>Play ▶</span></button>${f.poster ? `<img src="${b}${f.poster}" alt="" style="width:100%;height:100%;object-fit:cover">` : ""}<template><iframe src="${esc(f.embed)}?autoplay=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${esc(f.title)}" style="position:absolute;inset:0"></iframe></template></div>`;
-  return `<div class="film rv"><video preload="metadata" playsinline poster="${b}${f.poster}" src="${b}${f.src}"></video><button class="film-play" aria-label="Play ${esc(f.title)} with sound" data-cursor="Play"><span>Play ▶</span></button></div>`;
+  return `<div class="film rv"><video preload="metadata" playsinline poster="${b}${f.poster}" src="${b}${f.src}"></video><button class="film-play" aria-label="Play ${esc(f.title)}${f.silent ? "" : " with sound"}" data-cursor="Play"><span>Play ▶</span></button></div>`;
 }
 function component(c, p, b) {
   const list = Array.isArray(c.media) ? c.media : [c.media];
@@ -295,6 +295,7 @@ projects.forEach((p, i) => {
       <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
       <div><dt>Built with</dt><dd class="tools">${p.stack.map((s) => `<span class="chip line">${esc(s)}</span>`).join("")}</dd></div>
     </dl>
+    ${p.credit ? `<p class="mute" style="margin:18px 0 0;font-size:15px">${esc(p.credit)}${p.creditLink ? `<a class="ext-link" style="font:inherit" href="${p.creditLink.href}" target="_blank" rel="noopener">${esc(p.creditLink.label)} ${ARR_NE}</a>` : ""}</p>` : ""}
     ${p.link ? `<p style="margin:18px 0 0"><a class="ext-link" href="${p.link.href}" target="_blank" rel="noopener">${esc(p.link.label)} ${ARR_NE}</a></p>` : ""}
   </div>
 
