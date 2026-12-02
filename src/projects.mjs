@@ -44,7 +44,7 @@ export const projects = [
     client: "Stris · The Imaginarium",
     role: "Concept, art direction, motion, coded prototype",
     stack: ["HTML / CSS / JS", "GSAP", "Photo retouching", "Claude Code"],
-    featured: true,
+    filmLast: true,
     summary: "A homepage concept for a litigation firm, where the curtain rises in the firm's own conference room.",
     prompt: "raise the curtain in the firm's own conference room",
     hidePrompt: true,
@@ -54,6 +54,7 @@ export const projects = [
     cover: v("media/stris/a-hero.mp4", "media/stris/a-hero.jpg"),
     films: [{ title: "Page walkthrough", src: "media/stris/a-walk.mp4", poster: "media/stris/a-walk.jpg", silent: true }],
     components: [
+      { name: "Moodboard", wide: true, media: img("media/stris/a-board.jpg") },
       { name: "Services · hover swaps the room", wide: true, media: v("media/stris/a-services.mp4", "media/stris/a-services.jpg") },
       { name: "Menu", media: v("media/stris/a-menu.mp4", "media/stris/a-menu.jpg") },
       { name: "Quotes · scroll hand-off", media: v("media/stris/a-quotes.mp4", "media/stris/a-quotes.jpg") },
@@ -61,7 +62,6 @@ export const projects = [
       { name: "Who we are · scroll reveal", media: v("media/stris/a-who.mp4", "media/stris/a-who.jpg") },
       { name: "News · scroll reveal", wide: true, media: v("media/stris/a-news.mp4", "media/stris/a-news.jpg") },
       { name: "Process · v1, v2, v3 and v10, out of 10 built versions", wide: true, media: img("media/stris/a-process.jpg") },
-      { name: "Moodboard", wide: true, media: img("media/stris/a-board.jpg") },
     ],
   },
   {
@@ -72,7 +72,7 @@ export const projects = [
     client: "Stris · The Imaginarium",
     role: "Concept, art direction, motion, coded prototype",
     stack: ["HTML / CSS / JS", "SVG", "Photography", "Claude Code"],
-    featured: true,
+    filmLast: true,
     summary: "A homepage concept for a litigation firm, with one steady line running through the page.",
     prompt: "run one steady line through the letters of a whole homepage",
     hidePrompt: true,
@@ -83,13 +83,13 @@ export const projects = [
     cover: v("media/stris/b-hero.mp4", "media/stris/b-hero.jpg"),
     films: [{ title: "Page walkthrough", src: "media/stris/b-walk.mp4", poster: "media/stris/b-walk.jpg", silent: true }],
     components: [
+      { name: "Moodboard", wide: true, media: img("media/stris/b-board.jpg") },
       { name: "The line · Warm, Lethal, Elegance", wide: true, media: v("media/stris/b-line.mp4", "media/stris/b-line.jpg", "16 / 9") },
       { name: "The line lands inside the stem of the B", media: img("media/stris/b-stem.jpg") },
       { name: "The line turns ink", media: v("media/stris/b-quotes.mp4", "media/stris/b-quotes.jpg") },
       { name: "The building's lights switch on", media: v("media/stris/b-night.mp4", "media/stris/b-night.jpg") },
       { name: "Menu", media: v("media/stris/b-menu.mp4", "media/stris/b-menu.jpg") },
       { name: "Footer · the line ends in the T", wide: true, media: v("media/stris/b-footer.mp4", "media/stris/b-footer.jpg") },
-      { name: "Moodboard", wide: true, media: img("media/stris/b-board.jpg") },
     ],
   },
   {
@@ -101,6 +101,7 @@ export const projects = [
     role: "Concept, art direction, motion, coded prototype",
     stack: ["HTML / CSS / JS", "Canvas", "Letter swarm", "Claude Code"],
     featured: true,
+    filmLast: true,
     summary: "A homepage concept for a litigation firm, made of its own name.",
     prompt: "build the figures out of the letters of the firm's name",
     hidePrompt: true,
@@ -111,6 +112,7 @@ export const projects = [
     cover: v("media/stris/c-hero.mp4", "media/stris/c-hero.jpg"),
     films: [{ title: "Page walkthrough", src: "media/stris/c-walk.mp4", poster: "media/stris/c-walk.jpg", silent: true }],
     components: [
+      { name: "Moodboard", wide: true, media: img("media/stris/c-board.jpg") },
       { name: "Hadrian, the caveman, the eye", wide: true, media: v("media/stris/c-morph.mp4", "media/stris/c-morph.jpg", "16 / 9") },
       { name: "The knight · up to 5,200 letters, pushed away by the cursor", media: v("media/stris/c-knight.mp4", "media/stris/c-knight.jpg") },
       { name: "The eye opens into the war room", media: v("media/stris/c-eye.mp4", "media/stris/c-eye.jpg") },
@@ -120,7 +122,6 @@ export const projects = [
       { name: "Team · the photo tightens into a frame", media: v("media/stris/c-team.mp4", "media/stris/c-team.jpg") },
       { name: "Menu · a photo trails the cursor", media: v("media/stris/c-menu.mp4", "media/stris/c-menu.jpg") },
       { name: "Contact · the letters form the logo", wide: true, media: v("media/stris/c-logo.mp4", "media/stris/c-logo.jpg") },
-      { name: "Moodboard", wide: true, media: img("media/stris/c-board.jpg") },
     ],
   },
   {
@@ -132,6 +133,7 @@ export const projects = [
     role: "Concept, art direction, motion, coded prototype",
     stack: ["HTML / CSS / JS", "SVG", "Illustrator", "Claude Code"],
     featured: true,
+    filmLast: true,
     summary: "A homepage concept for a litigation firm, told with engravings and a single orange accent.",
     prompt: "let the pictures be witty so the copy can stay serious",
     hidePrompt: true,
@@ -142,6 +144,7 @@ export const projects = [
     cover: v("media/stris/d-hero.mp4", "media/stris/d-hero.jpg"),
     films: [{ title: "Page walkthrough", src: "media/stris/d-walk.mp4", poster: "media/stris/d-walk.jpg", silent: true }],
     components: [
+      { name: "Moodboard", wide: true, media: img("media/stris/d-board.jpg") },
       { name: "The logo flies into the rail", wide: true, media: v("media/stris/d-rail.mp4", "media/stris/d-rail.jpg", "16 / 9") },
       { name: "Collage gallery · zooms to full bleed", wide: true, media: v("media/stris/d-gallery.mp4", "media/stris/d-gallery.jpg") },
       { name: "The line runs into the h", media: v("media/stris/d-what.mp4", "media/stris/d-what.jpg") },
@@ -151,7 +154,6 @@ export const projects = [
       { name: "Contact · the letters fly into place", media: v("media/stris/d-contact.mp4", "media/stris/d-contact.jpg") },
       { name: "Menu · inks in an engraving from the cursor", wide: true, media: v("media/stris/d-menu.mp4", "media/stris/d-menu.jpg") },
       { name: "8 engravings, rebuilt from low-res tiles as layered vectors", wide: true, media: img("media/stris/d-illustrations.jpg") },
-      { name: "Moodboard", wide: true, media: img("media/stris/d-board.jpg") },
     ],
   },
   {
