@@ -39,7 +39,7 @@ export const projects = [
   {
     slug: "stris-art-of-law",
     thumb: "media/stris/thumb-a.jpg",
-    title: "Stris: The Art of Law",
+    title: "Stris: The Art of Law Website Concept",
     kind: "web",
     client: "Stris · The Imaginarium",
     role: "Concept, art direction, motion, coded prototype",
@@ -67,7 +67,7 @@ export const projects = [
   {
     slug: "stris-bring-on-the-goons",
     thumb: "media/stris/thumb-b.jpg",
-    title: "Stris: Bring on the Goons",
+    title: "Stris: Bring on the Goons Website Concept",
     kind: "web",
     client: "Stris · The Imaginarium",
     role: "Concept, art direction, motion, coded prototype",
@@ -95,7 +95,7 @@ export const projects = [
   {
     slug: "stris-lethal-art",
     thumb: "media/stris/thumb-c.jpg",
-    title: "Stris: Lethal Art",
+    title: "Stris: Lethal Art Website Concept\u00a001",
     kind: "web",
     client: "Stris · The Imaginarium",
     role: "Concept, art direction, motion, coded prototype",
@@ -127,7 +127,7 @@ export const projects = [
   {
     slug: "stris-lethal-art-illustration",
     thumb: "media/stris/thumb-d.jpg",
-    title: "Stris: Lethal Art Illustration",
+    title: "Stris: Lethal Art Website Concept\u00a002",
     kind: "web",
     client: "Stris · The Imaginarium",
     role: "Concept, art direction, motion, coded prototype",
@@ -159,7 +159,7 @@ export const projects = [
   {
     slug: "b2b-row-cannes",
     thumb: "media/b2b-row/thumb-b2b-row-at-cannes.jpg",
-    title: "B2B Row at Cannes",
+    title: "B2B Row at Cannes Website",
     kind: "web",
     client: "The Imaginarium",
     role: "Creative direction, UX design, AI engineer",
@@ -197,7 +197,7 @@ export const projects = [
   {
     slug: "top-dog-law",
     thumb: "media/top-dog-law/thumb-top-dog-law.jpg",
-    title: "Top Dog Law",
+    title: "Top Dog Law Website",
     kind: "web",
     client: "Top Dog Law",
     role: "Web design",
@@ -220,7 +220,7 @@ export const projects = [
   {
     slug: "liquid-rubber",
     thumb: "media/liquid-rubber/thumb-liquid-rubber.jpg",
-    title: "Liquid Rubber",
+    title: "Liquid Rubber Website",
     kind: "product",
     client: "Liquid Rubber · Zion & Zion",
     role: "UX + web design",
@@ -341,7 +341,7 @@ export const projects = [
   {
     slug: "arthur-andrew",
     thumb: "media/arthur-andrew/thumb-arthur-andrew-medical.jpg",
-    title: "Arthur Andrew Medical",
+    title: "Arthur Andrew Medical Website",
     kind: "product",
     client: "Arthur Andrew Medical · Zion & Zion",
     role: "Lead UX Designer",
@@ -383,7 +383,7 @@ export const projects = [
   {
     slug: "mint",
     thumb: "media/mint/thumb-mint-ai-hero.jpg",
-    title: "MINT AI Hero",
+    title: "MINT AI Website Hero",
     kind: "web",
     client: "MINT AI · The Imaginarium",
     role: "Animated hero, debugging",
@@ -423,7 +423,7 @@ export const projects = [
   {
     slug: "ssg-homepage",
     thumb: "media/ssg-homepage/thumb-solid-state-group.jpg",
-    title: "Solid State Group",
+    title: "Solid State Group Website",
     kind: "web",
     client: "Solid State Group · The Imaginarium",
     role: "UX + UI in Figma, interactive build",
@@ -453,7 +453,7 @@ export const projects = [
   {
     slug: "high-tide-pools",
     thumb: "media/high-tide-pools/thumb-high-tide-pools.jpg",
-    title: "High Tide Pools",
+    title: "High Tide Pools Website",
     kind: "web",
     client: "High Tide Pools · Hardpart Media",
     role: "Wireframe, UX + UI, coded homepage",
@@ -574,7 +574,7 @@ export const projects = [
   },
   {
     slug: "closet-factory",
-    title: "Closet Factory",
+    title: "Closet Factory Website",
     kind: "product",
     client: "Closet Factory · Zion & Zion",
     role: "Lead UX Designer",
@@ -593,7 +593,7 @@ export const projects = [
   },
   {
     slug: "ericka-mccauley",
-    title: "Ericka McCauley for Trustee",
+    title: "Ericka McCauley for Trustee Website",
     kind: "web",
     client: "Campaign · Hobart Township, Indiana",
     role: "Brand, design + front-end build",
