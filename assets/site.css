@@ -327,6 +327,7 @@ body::after {
 .row a { display: grid; grid-template-columns: 56px minmax(0, 1fr) 200px 150px 70px 30px; align-items: center; gap: 20px; padding: clamp(18px, 2.2vw, 30px) 0; transition: padding 0.5s var(--ease), color 0.3s; }
 .row h2 { margin: 0; font-size: clamp(30px, 5vw, 82px); font-weight: 800; letter-spacing: -0.045em; line-height: 0.95; font-variation-settings: "wdth" 88; transition: font-variation-settings 0.7s var(--ease); }
 .row a:hover h2 { font-variation-settings: "wdth" 125; }
+.row h2 .ln { display: block; white-space: nowrap; }
 .row a:hover { color: var(--blue); padding-left: 16px; }
 .row .arr { font-size: 26px; transition: transform 0.4s var(--ease); }
 .row a:hover .arr { transform: rotate(-45deg); }

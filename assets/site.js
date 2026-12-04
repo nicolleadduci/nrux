@@ -235,6 +235,37 @@
   }));
   try { if (localStorage.getItem("nrux-view-v4") === "grid") views.find((b) => b.dataset.v === "grid")?.click(); } catch {}
 
+  /* work list: lock each title's line breaks to its hover layout (wider wdth + left padding),
+     so the hover widens the letters without adding a line */
+  const rowTitles = $$(".row h2");
+  if (rowTitles.length) {
+    const lockLines = () => rowTitles.forEach((h) => {
+      const a = h.closest("a");
+      const w = h.getBoundingClientRect().width;
+      if (!w) return;
+      const words = (h.dataset.t ??= h.textContent.trim()).split(/ +/);
+      const hoverW = a.matches(":hover") ? w : w - 16; // hover adds 16px left padding
+      const probe = h.cloneNode(false);
+      probe.style.cssText = `position:absolute;left:-9999px;top:0;visibility:hidden;transition:none;width:${hoverW}px;font-variation-settings:"wdth" 125`;
+      probe.innerHTML = words.map((t) => `<span>${t.replace(/&/g, "&amp;").replace(/</g, "&lt;")}</span>`).join(" ");
+      a.appendChild(probe);
+      const lines = [];
+      let top = null;
+      [...probe.children].forEach((s, i) => {
+        if (s.offsetTop !== top) { lines.push([]); top = s.offsetTop; }
+        lines[lines.length - 1].push(words[i]);
+      });
+      probe.remove();
+      h.replaceChildren(...lines.map((l) => Object.assign(document.createElement("span"), { className: "ln", textContent: l.join(" ") })));
+    });
+    let rt;
+    const relock = () => { clearTimeout(rt); rt = setTimeout(lockLines, 120); };
+    (document.fonts?.ready || Promise.resolve()).then(lockLines);
+    addEventListener("resize", relock);
+    filters.forEach((b) => b.addEventListener("click", () => requestAnimationFrame(lockLines)));
+    views.forEach((b) => b.addEventListener("click", () => requestAnimationFrame(lockLines)));
+  }
+
   const peek = $(".peek");
   if (peek && fine) {
     let px = 0, py = 0, tx = 0, ty = 0, on = false;
